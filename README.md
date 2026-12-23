@@ -1,5 +1,8 @@
 # Lumen: open-source components
 
+> **Lumen 0.9.7 and later contain no FFmpeg.** The FFmpeg 6.0.1 source and build script here are
+> kept for Lumen 0.9.4 to 0.9.6, which included it. librtmp (below) is in every version.
+
 Lumen, an Android media player, includes two libraries under the **GNU Lesser General Public
 License 2.1** (LGPL). This repository holds their exact source code and how they were built, as
 that licence requires. Lumen's own code is not part of this repository.
